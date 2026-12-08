@@ -6,6 +6,8 @@
   --meta-color: #a2b1c2;
   --meta-bg: #354151;
   flex: 1;
+  height: 100vh;
+  height: 100dvh;
   min-width: 0;
   min-height: 0;
   display: flex;
